@@ -1,0 +1,11 @@
+{
+  "name": "拾光 · 梦想行动舱",
+  "short_name": "拾光",
+  "description": "本地优先的梦想与15分钟行动管理工具",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#102923",
+  "icons": []
+}
